@@ -1,0 +1,442 @@
+.vertical-donation-form {
+  width: 100%;
+  scroll-margin-top: 120px;
+  margin-top: var(--space-32);
+ align-self: start
+}
+
+.vertical-donation-card {
+  background-color: #e8f5e9;
+  padding: var(--space-32);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-24);
+}
+
+.vertical-donation-title {
+  margin: 0;
+}
+
+.vertical-donation-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-24);
+}
+
+.vertical-donation-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+}
+
+.vertical-donation-inline {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-16);
+}
+
+.vertical-donation-label {
+  font-size: var(--fs-14);
+  font-weight: 600;
+  color: var(--color-900);
+}
+
+.vertical-donation-input {
+  width: 100%;
+  padding: var(--space-12) var(--space-16);
+  border: 1px solid var(--color-300);
+  border-radius: var(--radius-md);
+  background-color: var(--color-white);
+  font-size: var(--fs-16);
+  line-height: 1.5;
+  color: var(--color-900);
+  transition: var(--transition);
+  box-sizing: border-box;
+  height: 44px;
+}
+
+.vertical-donation-input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(48, 174, 227, 0.1);
+}
+
+.vertical-donation-select {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: 44px;
+  border: 1px solid var(--color-300);
+  border-radius: var(--radius-md);
+  background-color: var(--color-white);
+  box-sizing: border-box;
+}
+
+.vertical-donation-select:focus-within {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(48, 174, 227, 0.1);
+}
+
+.vertical-donation-select select.vertical-donation-input {
+  field-sizing: content;
+  width: auto;
+  max-width: 100%;
+  flex: 0 1 auto;
+  height: 42px;
+  margin-left: var(--space-16);
+  padding: 0 22px 0 0;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  background-color: transparent;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='10' viewBox='0 0 12 12'%3E%3Cpath fill='%231a1a1a' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 6px center;
+  background-size: 10px;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  cursor: pointer;
+}
+
+.vertical-donation-select select.vertical-donation-input:focus {
+  outline: none;
+  border: none;
+  box-shadow: none;
+}
+
+select.vertical-donation-input::-ms-expand {
+  display: none;
+}
+
+.vertical-donation-frequency {
+  display: flex;
+  gap: var(--space-12);
+}
+
+.vertical-donation-frequency-btn {
+  flex: 1;
+  padding: var(--space-12) var(--space-16);
+  border: 1px solid var(--color-300);
+  border-radius: var(--radius-md);
+  background-color: var(--color-white);
+  font-size: var(--fs-14);
+  font-weight: 600;
+  color: var(--color-900);
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.vertical-donation-frequency-btn.active {
+  background-color: #c8e6c9;
+  border-color: #4caf50;
+}
+
+.vertical-donation-amounts {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-12);
+}
+
+.vertical-donation-amount-btn {
+  padding: var(--space-12) var(--space-16);
+  border: 1px solid var(--color-300);
+  border-radius: var(--radius-md);
+  background-color: var(--color-white);
+  font-size: var(--fs-14);
+  font-weight: 600;
+  text-align: center;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.vertical-donation-amount-btn.active {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-white);
+}
+
+.vertical-donation-amount-btn:hover:not(.active) {
+  background-color: var(--color-100);
+  border-color: var(--color-primary);
+}
+
+.vertical-donation-submit {
+  width: 100%;
+  padding: var(--space-12) var(--space-24);
+  border: none;
+  border-radius: var(--radius-md);
+  background-color: #4caf50;
+  color: var(--color-white);
+  font-size: var(--fs-16);
+  font-weight: 700;
+  line-height: 1.5;
+  cursor: pointer;
+  transition: var(--transition);
+  white-space: nowrap;
+  box-sizing: border-box;
+  height: 44px;
+}
+
+.vertical-donation-submit:hover {
+  background-color: #45a049;
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-md);
+}
+
+.vertical-donation-error {
+  padding: 12px 16px;
+  border-radius: 8px;
+  background-color: #fee;
+  color: #c33;
+  border: 1px solid #fcc;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+
+.vertical-donation-amount-wrapper {
+  display: flex;
+  align-items: center;
+}
+
+.vertical-donation-amount-wrapper .vertical-donation-input {
+  text-align: center;
+  border-left: none;
+  border-right: none;
+  border-radius: 0;
+}
+
+.vertical-donation-amount-wrapper .vertical-donation-amount-btn {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-300);
+  padding: 0 var(--space-16);
+  height: 44px;
+  cursor: pointer;
+  font-size: var(--fs-20);
+  line-height: 1;
+  color: var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+}
+
+.vertical-donation-amount-wrapper .vertical-donation-amount-btn:first-of-type {
+  border-radius: var(--radius-md) 0 0 var(--radius-md);
+}
+
+.vertical-donation-amount-wrapper .vertical-donation-amount-btn:last-of-type {
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+}
+
+/* Quantity Section Styles */
+.vertical-donation-quantity-wrapper {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--color-300);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background-color: var(--color-white);
+}
+
+.vertical-donation-quantity-wrapper .vertical-donation-quantity-input {
+  text-align: center;
+  border: none;
+  border-radius: 0;
+  border-left: 1px solid var(--color-300);
+  border-right: 1px solid var(--color-300);
+  flex: 1;
+  height: 44px;
+  padding: 0;
+  -moz-appearance: textfield;
+}
+
+.vertical-donation-quantity-wrapper .vertical-donation-quantity-input::-webkit-outer-spin-button,
+.vertical-donation-quantity-wrapper .vertical-donation-quantity-input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.vertical-donation-quantity-wrapper .vertical-donation-quantity-btn {
+  background-color: var(--color-white);
+  border: none;
+  padding: 0 var(--space-16);
+  height: 44px;
+  cursor: pointer;
+  font-size: var(--fs-20);
+  font-weight: 600;
+  line-height: 1;
+  color: var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  transition: var(--transition);
+}
+
+.vertical-donation-quantity-wrapper .vertical-donation-quantity-btn:hover {
+  background-color: var(--color-100);
+}
+
+.vertical-donation-quantity-wrapper .vertical-donation-quantity-btn:first-of-type {
+  border-right: 1px solid var(--color-300);
+}
+
+.vertical-donation-quantity-wrapper .vertical-donation-quantity-btn:last-of-type {
+  border-left: 1px solid var(--color-300);
+}
+
+/* =========================================
+   Qurbani Tabs
+========================================= */
+
+.vertical-donation-tabs {
+  display: flex;
+  align-items: center;
+  gap: var(--space-12);
+  margin-bottom: var(--space-24);
+}
+
+.vertical-donation-tab {
+  flex: 1;
+  height: 48px;
+  border: 1px solid var(--color-300);
+  border-radius: var(--radius-md);
+  background-color: var(--color-white);
+  color: var(--color-900);
+  font-size: var(--fs-15);
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.vertical-donation-tab:hover {
+  border-color: #4caf50;
+  background-color: #f1f8f1;
+}
+
+.vertical-donation-tab.active {
+  background-color: #4caf50;
+  border-color: #4caf50;
+  color: var(--color-white);
+  box-shadow: var(--shadow-sm);
+}
+
+/* =========================================
+   Other Ways To Donate
+========================================= */
+
+.other-ways-donation-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+  padding-top: 0;
+}
+
+.other-ways-section-title {
+  font-size: var(--fs-14);
+  font-weight: 600;
+  color: var(--color-900);
+  margin: 0;
+}
+
+.other-ways-section-desc {
+  font-size: var(--fs-14);
+  color: var(--color-700);
+  line-height: 1.5;
+  margin: 0;
+}
+
+.other-ways-inline {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-12);
+}
+
+.other-donation-btn {
+  width: 100%;
+  height: 44px;
+  border: 1px solid var(--color-300);
+  border-radius: var(--radius-md);
+  background-color: var(--color-white);
+  color: var(--color-900);
+  font-size: var(--fs-5);
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+  padding: var(--space-12) var(--space-16);
+  box-sizing: border-box;
+  text-align: center;
+  line-height: 1.5;
+}
+
+.other-donation-btn:hover {
+  background-color: #4caf50;
+  border-color: #4caf50;
+  color: var(--color-white);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-sm);
+}
+
+.other-donation-btn-full {
+  width: 100%;
+  height: 44px;
+  border: 1px solid var(--color-300);
+  border-radius: var(--radius-md);
+  background-color: var(--color-white);
+  color: var(--color-900);
+  font-size: var(--fs-14);
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+  padding: var(--space-12) var(--space-16);
+  box-sizing: border-box;
+  text-align: center;
+  line-height: 1.5;
+}
+
+.other-donation-btn-full:hover {
+  background-color: #4caf50;
+  border-color: #4caf50;
+  color: var(--color-white);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-sm);
+}
+
+/* =========================================
+   Mobile Responsive
+========================================= */
+
+@media (max-width: 768px) {
+  .vertical-donation-tabs {
+    flex-direction: row;
+    gap: 0;
+    margin-bottom: var(--space-24);
+    margin-left: var(--space-16);
+    margin-right: var(--space-16);
+  }
+
+  .vertical-donation-tab {
+    flex: 1;
+    border-radius: 0 !important;
+    padding: 10px 0 !important;
+    font-size: 13px !important;
+    font-weight: 600;
+    text-align: center;
+    height: auto;
+  }
+
+  .other-ways-inline {
+    /* grid-template-columns: repeat(2, minmax(0, 1fr)); */
+    grid-template-columns: 1fr;
+  }
+
+  .other-donation-btn,
+  .other-donation-btn-full {
+    font-size: var(--fs-13);
+    height: 44px;
+  }
+}

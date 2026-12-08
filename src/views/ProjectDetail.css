@@ -1,0 +1,328 @@
+.project-detail-page {
+  width: 100%;
+}
+
+/* Statistics Section */
+.project-stats-section {
+  padding: var(--space-48) 0;
+}
+
+.project-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-24);
+}
+
+.project-stat-card {
+  padding: var(--space-24);
+  text-align: center;
+  transition: transform 0.2s var(--ease), box-shadow 0.2s var(--ease);
+}
+
+.project-stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.project-stat-icon {
+  font-size: var(--fs-32);
+  margin-bottom: var(--space-12);
+}
+
+.project-stat-icon svg {
+  width: 48px;
+  height: 48px;
+  color: var(--color-primary);
+}
+
+.project-stat-number {
+  font-size: var(--fs-32);
+  font-weight: 700;
+  color: var(--color-primary);
+  margin-bottom: var(--space-8);
+  line-height: 1.2;
+}
+
+.project-stat-label {
+  font-size: var(--fs-14);
+  color: var(--color-600);
+  line-height: 1.4;
+}
+
+/* Content Section */
+.project-content-section {
+  padding: var(--space-16) 0;
+}
+
+.project-content-grid {
+  display: grid;
+  gap: var(--space-32);
+  align-items: center;
+}
+
+.project-content-left { 
+  padding-inline: 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+.project-content-subtitle {
+  font-size: var(--fs-20);
+  font-weight: 600;
+  color: var(--color-primary);
+  margin: var(--space-8) 0 var(--space-24) 0;
+  line-height: 1.4;
+}
+
+.project-content-text {
+  color: var(--color-600);
+  line-height: 1.8;
+}
+
+.project-content-quran-ayat {
+  text-align: center;
+  padding: var(--space-24) var(--space-32);
+  margin: 0 0 var(--space-24) 0;
+  background: linear-gradient(135deg, rgba(var(--color-primary-rgb, 45, 106, 79), 0.05) 0%, rgba(var(--color-primary-rgb, 45, 106, 79), 0.02) 100%);
+  border-radius: var(--radius-md);
+  border-left: 4px solid var(--color-primary);
+  border-right: 4px solid var(--color-primary);
+}
+
+.project-content-quran-ayat__text {
+  font-size: var(--fs-18);
+  font-style: italic;
+  line-height: 1.8;
+  color: var(--color-800);
+  margin: 0 0 var(--space-12) 0;
+  font-weight: 500;
+}
+
+.project-content-quran-ayat__text::before {
+  content: '"';
+  font-size: var(--fs-24);
+  color: var(--color-primary);
+  margin-right: 4px;
+}
+
+.project-content-quran-ayat__text::after {
+  content: '"';
+  font-size: var(--fs-24);
+  color: var(--color-primary);
+  margin-left: 4px;
+}
+
+.project-content-quran-ayat__reference {
+  font-size: var(--fs-14);
+  color: var(--color-primary);
+  font-weight: 600;
+  display: block;
+}
+
+.project-content-hadith {
+  margin-top: var(--space-8);
+}
+
+.project-content-hadith__prefix {
+  font-size: var(--fs-16);
+  font-weight: 600;
+  color: var(--color-800);
+  margin: 0 0 var(--space-12) 0;
+}
+
+.project-content-quran-ayat--hadith {
+  margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+  .project-content-subtitle {
+    font-size: var(--fs-18);
+  }
+
+  .project-content-quran-ayat {
+    padding: var(--space-20) var(--space-16);
+  }
+
+  .project-content-quran-ayat__text {
+    font-size: var(--fs-16);
+  }
+
+  .project-content-quran-ayat__reference {
+    font-size: var(--fs-13);
+  }
+}
+
+/* Single video embed */
+.project-content-video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  /* max-height: 280px; */
+  /* margin-top: var(--space-32); */
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  display: block;
+}
+
+/* Testimonials: mobile-only variant */
+.testimonials-mobile-only {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .testimonials-mobile-only {
+    display: block;
+  }
+}
+
+.project-content-video iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+.project-content-video-thumbnail {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  cursor: pointer;
+  background: var(--color-900);
+}
+
+.project-content-video-thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 0.3s ease;
+}
+
+.project-content-video-thumbnail:hover img {
+  opacity: 0.8;
+}
+
+.play-button-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.play-button {
+  transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.project-content-video-thumbnail:hover .play-button {
+  transform: scale(1.1);
+}
+
+.project-main-image {
+  width: 100%;
+  margin: var(--space-32) 0;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.project-main-image-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+/* Donate Sidebar */
+.project-donate-sidebar {
+  position: sticky;
+  top: var(--space-24);
+  align-self: start;
+}
+
+/* Full Width Image Section */
+.project-full-image-section {
+  width: 100%;
+  padding: var(--space-48) 0;
+  margin: var(--space-48) 0;
+}
+
+.project-full-image-container {
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.project-full-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+  min-height: 400px;
+  max-height: 600px;
+}
+
+.project-full-image-text {
+  margin-top: var(--space-24);
+}
+
+.project-full-image-paragraph {
+  color: var(--color-600);
+  line-height: 1.8;
+  margin-bottom: var(--space-16);
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .project-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .project-donate-sidebar {
+    position: static;
+  }
+}
+
+/* Below lg breakpoint: single column — show donate / initiatives first, then main content (image section follows in page flow) */
+@media (max-width: 991px) {
+  .project-content-grid {
+    align-items: stretch;
+  }
+
+  .project-donate-sidebar {
+    order: -1;
+  }
+
+  .project-content-left {
+    order: 1;
+  }
+}
+
+@media (max-width: 768px) {
+  .project-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .project-stat-card {
+    width: 100%;
+  }
+
+  .project-full-image-section {
+    padding: var(--space-32) 0;
+    margin: var(--space-32) 0;
+  }
+
+  .project-full-image {
+    min-height: 300px;
+    max-height: 400px;
+  }
+}
+
+@media (max-width: 480px) {
+  .project-full-image {
+    min-height: 250px;
+    max-height: 350px;
+  }
+}
+

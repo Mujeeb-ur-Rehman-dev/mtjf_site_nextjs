@@ -1,0 +1,162 @@
+.zakat-calculator-page {
+  min-height: 100vh;
+  background: var(--color-100);
+}
+
+.zakat-header {
+  margin-bottom: var(--space-48);
+}
+
+.zakat-nisab-selector {
+  width: 100%;
+  text-align: left;
+  background: var(--color-white);
+  border: 1px solid var(--color-200);
+  border-radius: var(--radius-md);
+  padding: var(--space-20);
+  margin: 0 auto;
+}
+
+.zakat-nisab-selector__title {
+  margin: 0 0 var(--space-12);
+  color: var(--color-primary);
+  font-size: var(--fs-32);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.zakat-nisab-selector__options {
+  display: flex;
+  align-items: center;
+  gap: var(--space-24);
+  flex-wrap: wrap;
+}
+
+.zakat-nisab-option {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-10);
+  color: var(--color-900);
+  font-size: var(--fs-24);
+  line-height: 1.4;
+  cursor: pointer;
+}
+
+.zakat-nisab-option input[type='radio'] {
+  width: 18px;
+  height: 18px;
+  accent-color: #1e81ce;
+  margin: 0;
+}
+
+.zakat-calculator-wrapper {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-32);
+}
+
+@media (min-width: 992px) {
+  .zakat-calculator-wrapper {
+    grid-template-columns: 2.2fr 0.8fr;
+    gap: var(--space-40);
+  }
+}
+
+.zakat-main-content {
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  padding: var(--space-32);
+  box-shadow: var(--shadow-md);
+}
+
+.zakat-tabs-nav {
+  display: flex;
+  gap: var(--space-8);
+  border-bottom: 2px solid var(--color-200);
+  padding-bottom: var(--space-16);
+  flex-wrap: wrap;
+}
+
+.zakat-tab-btn {
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+  padding: var(--space-12) var(--space-20);
+  border: none;
+  background: transparent;
+  color: var(--color-600);
+  font-weight: 600;
+  cursor: pointer;
+  border-bottom: 3px solid transparent;
+  margin-bottom: -2px;
+  transition: var(--transition);
+  font-size: var(--fs-16);
+}
+
+.zakat-tab-btn:hover {
+  color: var(--color-primary);
+  background: var(--color-100);
+  border-radius: var(--radius-sm) var(--radius-sm) 0 0;
+}
+
+.zakat-tab-btn.active {
+  color: var(--color-primary);
+  border-bottom-color: var(--color-primary);
+  background: var(--color-100);
+  border-radius: var(--radius-sm) var(--radius-sm) 0 0;
+}
+
+.zakat-tab-icon {
+  font-size: var(--fs-20);
+}
+
+.zakat-tab-label {
+  white-space: nowrap;
+}
+
+.zakat-tab-content {
+  /* padding-top: var(--space-32); */
+  min-height: 400px;
+}
+
+@media (max-width: 768px) {
+  .zakat-tabs-nav {
+    gap: var(--space-4);
+  }
+  
+  .zakat-tab-btn {
+    padding: var(--space-8) var(--space-12);
+    font-size: var(--fs-14);
+  }
+  
+  .zakat-tab-icon {
+    font-size: var(--fs-16);
+  }
+  
+  .zakat-main-content {
+    padding: var(--space-20);
+  }
+  
+  .zakat-tab-content {
+    min-height: 300px;
+  }
+
+  .zakat-nisab-selector {
+    padding: var(--space-16);
+  }
+
+  .zakat-nisab-selector__title {
+    font-size: var(--fs-24);
+  }
+
+  .zakat-nisab-selector__options {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-12);
+  }
+
+  .zakat-nisab-option {
+    font-size: var(--fs-16);
+  }
+}
+
