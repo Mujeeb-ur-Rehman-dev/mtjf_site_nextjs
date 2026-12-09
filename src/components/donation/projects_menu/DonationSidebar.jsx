@@ -29,7 +29,7 @@ const DonationSidebar = ({
   const displayTotalAmount = shouldConvert ? Math.round(Number(totalAmount || 0) / rate) : Math.round(Number(totalAmount || 0))
 
   const currentPath = `${location.pathname}${location.search}${location.hash || ''}`
-  const returnTo = location.state?.returnTo
+  const returnTo = null
 
   useEffect(() => {
     setNavigating(false)

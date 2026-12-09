@@ -62,7 +62,7 @@ const DonationForm = ({
   className = ''
 }) => {
   const navigate = useNavigate()
-  const { setDonationFormData, updateProjectDonation } = useDonation()
+  const { setDonationFormData, setProjectDonationData } = useDonation()
   const projectCards = useWebsiteDonationProjects(FALLBACK_PROJECT_CARDS)
   /** API catalog first; static `projects` prop kept for later / page-specific forms. */
   const selectableProjects = useMemo(
@@ -318,7 +318,7 @@ const DonationForm = ({
 
     // Avoid double counting: clear old single-flow object.
     setDonationFormData(null)
-    updateProjectDonation(projectDonationItem)
+    setProjectDonationData([projectDonationItem])
 
     // Call original onSubmit if provided
     onSubmit?.(donationData)
