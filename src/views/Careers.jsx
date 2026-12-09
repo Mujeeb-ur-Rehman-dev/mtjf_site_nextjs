@@ -27,7 +27,8 @@ const Careers = () => {
   });
   // Rest of components - loads on more scroll
   const [restRef, showRest] = useIntersectionObserver({ 
-    rootMargin: '200px'
+    rootMargin: '200px',
+    loadImmediately: true
   });
 
   return (
