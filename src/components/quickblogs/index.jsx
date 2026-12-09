@@ -26,7 +26,7 @@ const QuickBlogs = () => {
           {regularBlogs.map((blog) => (
             <Link
               key={blog.id}
-              href={blog.link}
+              href={blog.link || `/blogs/${blog.id}`}
               className="blog-card card overflow-hidden text-left"
             >
               <div className="blog-card-image">
@@ -48,7 +48,7 @@ const QuickBlogs = () => {
 
         <div className="featured-blog col-12 lg-8">
           <Link
-            href={featuredBlog.link}
+            href={featuredBlog.link || `/blogs/${featuredBlog.id}`}
             className="featured-blog-card simple-featured-blog"
           >
             <img 

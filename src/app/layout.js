@@ -21,8 +21,8 @@ const montserrat = Montserrat({
 export const metadata = {
   metadataBase: new URL('https://mtjfoundation.org'),
   title: {
-    default: 'MTJ Foundation | Serving Humanity with Compassion',
-    template: '%s | MTJ Foundation',
+    default: 'MTJ Foundation',
+    template: 'MTJ Foundation',
   },
   description:
     'Molana Tariq Jamil (MTJ) Foundation is a non-profit organization in Pakistan dedicated to healthcare, education, clean water, orphan care, and disaster relief.',
