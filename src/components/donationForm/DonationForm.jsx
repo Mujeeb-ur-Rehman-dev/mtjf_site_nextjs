@@ -324,7 +324,7 @@ const DonationForm = ({
     onSubmit?.(donationData)
 
     // Navigate to checkout (context now has projectDonations)
-    navigate('/checkout')
+    navigate('/checkout', { state: { returnTo: '/donate' } })
   }
 
   const idPrefix = formId || 'donation-form'
