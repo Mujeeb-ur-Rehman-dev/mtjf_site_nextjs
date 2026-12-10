@@ -7,9 +7,9 @@ const HeroContent = () => {
   return (
     <div className='text-white md:d-flex hero_content'>
         <div className='section-left text-center'>
-         <h4>
+         {/* <h4>
          — <span className='text-white'>MTJ Foundation</span> —
-         </h4>
+         </h4> */}
          <p className='heading-secondary clr-black'>A Legacy of Compassion</p>
          <h1 className='clr-black main_page_heading mt-0'>
           A Future of Hope, <br/>
